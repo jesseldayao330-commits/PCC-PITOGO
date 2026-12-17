@@ -1,0 +1,6 @@
+{
+  "name": "Pitogo Commercial Center Monthly Rentals",
+  "description": "Monthly rent payment ledger, balance carry-over tracking, yearly summary, Excel export, and printable reports for Pitogo Commercial Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
